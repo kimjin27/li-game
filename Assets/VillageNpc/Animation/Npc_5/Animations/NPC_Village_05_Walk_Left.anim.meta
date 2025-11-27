@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 079d6439038674e2085e99aa56fc7bee
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234548
+  packageName: PixelArt_VillageNpc
+  packageVersion: 1.0
+  assetPath: Assets/VillageNpc/Animation/Npc_5/Animations/NPC_Village_05_Walk_Left.anim
+  uploadId: 530872

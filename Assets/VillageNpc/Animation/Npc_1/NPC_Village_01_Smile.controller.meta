@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0911ec97e6a664093a760d2d829c04a1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234548
+  packageName: PixelArt_VillageNpc
+  packageVersion: 1.0
+  assetPath: Assets/VillageNpc/Animation/Npc_1/NPC_Village_01_Smile.controller
+  uploadId: 530872

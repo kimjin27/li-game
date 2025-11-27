@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d3e9901f6c919461f97b555087c05d2e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234548
+  packageName: PixelArt_VillageNpc
+  packageVersion: 1.0
+  assetPath: Assets/VillageNpc/Animation/Npc_2/Animations/NPC_Village_02_Walk_UP.anim
+  uploadId: 530872

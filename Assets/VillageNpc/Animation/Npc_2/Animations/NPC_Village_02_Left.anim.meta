@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2df9c60bfb97d4b04bc65e44e37bcafc
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234548
+  packageName: PixelArt_VillageNpc
+  packageVersion: 1.0
+  assetPath: Assets/VillageNpc/Animation/Npc_2/Animations/NPC_Village_02_Left.anim
+  uploadId: 530872

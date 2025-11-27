@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f502b50ea6f3b4285836af7c4aa5363d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234548
+  packageName: PixelArt_VillageNpc
+  packageVersion: 1.0
+  assetPath: Assets/VillageNpc/Animation/Npc_6/Animations/NPC_Village_06_Down.anim
+  uploadId: 530872

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ba7d40ae52b53403e8e4303469d888b7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234548
+  packageName: PixelArt_VillageNpc
+  packageVersion: 1.0
+  assetPath: Assets/VillageNpc/Animation/Npc_2/Animations/NPC_Village_02_Up.anim
+  uploadId: 530872

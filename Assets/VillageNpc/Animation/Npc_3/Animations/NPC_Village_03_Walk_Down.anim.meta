@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f835524bc6b544331ae1b32bcc36c478
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 234548
+  packageName: PixelArt_VillageNpc
+  packageVersion: 1.0
+  assetPath: Assets/VillageNpc/Animation/Npc_3/Animations/NPC_Village_03_Walk_Down.anim
+  uploadId: 530872

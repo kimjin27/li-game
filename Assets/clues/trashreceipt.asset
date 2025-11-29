@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d79e75379c4c67b4b974e19c241e6947, type: 3}
+  m_Name: trashreceipt
+  m_EditorClassIdentifier: 
+  clueId: trash_receipt
+  clueName: "\uAD6C\uACA8\uC9C4 \uC601\uC218\uC99D"
+  description: "\uB85C\uD504, \uBC15\uC2A4, \uB048\uC744 \uAD6C\uC785\uD55C \uAE30\uB85D\uC774
+    \uC788\uB2E4.\n\uBC2D\uC744 \uD30C\uD5E4\uCE58\uAE30 \uC704\uD55C \uC900\uBE44\uBB3C\uC774
+    \uC544\uB2CC\uAC00?"
+  icon: {fileID: 0}
